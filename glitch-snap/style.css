@@ -1,0 +1,39 @@
+:root {
+  color-scheme: dark;
+  --lime: #bcff36;
+  --muted: #bbbcc7;
+  --line: #333640;
+  --spectrum: linear-gradient(110deg, #00eac5, #54ccff, #8956ff, #fe3f88, #ffa659, #d6ff4b);
+  font: 112.5%/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #f5f6fb;
+  background: #0b0c11;
+  overflow-wrap: anywhere;
+}
+body { max-width: 39rem; margin: auto; padding: 0 1.2rem 3rem; }
+header, footer { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; justify-content: space-between; padding: 1.2rem 0; }
+header { border-bottom: 1px solid var(--line); }
+.brand { display: inline-flex; gap: .65rem; align-items: center; color: inherit; font-size: 1.2rem; font-weight: 800; letter-spacing: -.04em; text-decoration: none; }
+.brand img { border-radius: 23%; }
+a { color: var(--lime); text-underline-offset: .22em; padding-block: .4rem; }
+a:hover { color: white; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #54ccff; outline-offset: 4px; }
+h1, h2 { line-height: 1.12; text-wrap: balance; }
+h1 { font-size: clamp(2.4rem, 8vw, 3.8rem); margin: 2rem 0 .75rem; letter-spacing: -.055em; }
+h2 { font-size: 1.4rem; margin: 2.2rem 0 .55rem; letter-spacing: -.025em; }
+p { color: #d3d5df; margin: .55rem 0 1rem; }
+.contact { padding: 1.4rem; margin: 1.7rem 0 2.5rem; border-radius: 1.2rem; background: linear-gradient(#181a22, #181a22) padding-box, var(--spectrum) border-box; border: 2px solid transparent; }
+.contact h2 { margin-top: 0; }
+.contact a { display: inline-block; font-weight: 600; }
+details { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; padding: 1rem 0; font-weight: 600; }
+summary::marker { color: var(--lime); }
+details[open] summary { color: var(--lime); }
+details[open] p:last-child { margin-bottom: 1.4rem; }
+@media (max-width: 24rem) {
+  body { padding-inline: 1rem; }
+  header { gap: .3rem; font-size: .9rem; }
+  .brand { font-size: 1rem; gap: .4rem; }
+  .brand img { width: 36px; height: 36px; }
+  .contact { padding: 1rem; }
+}
+footer { margin-top: 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
